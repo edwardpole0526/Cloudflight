@@ -10,6 +10,25 @@ The game features three different modes, including single-player, competitive mu
 - **Multiplayer Mode:** Compete against another player using punching, weapons and power-ups while avoiding natural disasters.
 - **Level Mode:** Work together with another player to solve puzzles, activate buttons and levers, avoid traps, and reach outer space.
 
+## Screenshots
+
+### Endless Mode
+![Endless Mode](screenshots/endlessmode_start.png)
+![Gameplay](screenshots/endlessmode_mid.png)
+![Obstacles](screenshots/endlessmode_obstacles.png)
+
+### Multiplayer Mode
+![Flood](screenshots/multiplayer_flood.png)
+![Lightning](screenshots/multiplayer_lightning.png)
+![Wind](screenshots/multiplayer_wind.png)
+
+### Cooperative Level Mode
+![Snow](screenshots/level_snow.png)
+![Level Complete](screenshots/level_complete.png)
+
+### Tutorial
+![Tutorial](screenshots/tutorial_page.png)
+
 ## How to Run
 
 ### 1. Install Python
